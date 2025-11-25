@@ -1,0 +1,44 @@
+body{
+  background-color: black;
+  
+}
+
+
+.countainer{
+  width: 1240px;
+  padding: 0 auto;
+  margin: 0 10px;
+
+}
+.card-list{
+  margin-top: 100px;
+  display: flex;
+  justify-content: space-around;
+
+
+
+  list-style-type: none;
+  padding-left: 0;
+}
+.card-item{
+  border:2px solid #adff2f;
+  width: max-content;
+  background-color: #202020 ;
+  padding: 15px 25px;
+  border-radius: 10px;
+  
+}
+.card-title{
+  color: #a8f604;
+}
+.narx{
+  color: #4c4c4c;
+
+}
+.card-link{
+  text-align: center;
+  display: block;
+ 
+  padding: 3px;
+  
+}
